@@ -1,0 +1,11 @@
+# env files
+.env
+
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+
+# system
+.vscode/
